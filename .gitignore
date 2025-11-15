@@ -23,7 +23,6 @@
 /playgrounds/**/out/
 
 # production
-/dist
 /packages/**/dist
 /playgrounds/**/dist
 
