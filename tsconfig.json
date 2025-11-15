@@ -23,5 +23,5 @@
     "isolatedModules": true,
     "verbatimModuleSyntax": true
   },
-  "exclude": ["node_modules", "**/*.test.tsx?"]
+  "exclude": ["node_modules", "**/*.test.tsx?", "**/*.test.ts", "**/*.spec.ts", "src/hooks/__mocks__"]
 }

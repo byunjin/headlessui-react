@@ -5,7 +5,7 @@ export function match<TValue extends string | number = string, TReturnValue = un
 ): TReturnValue {
   if (value in lookup) {
     let returnValue = lookup[value]
-    return typeof returnValue === 'function' ? returnValue(...args) : returnValue
+    return (typeof returnValue === 'function' ? returnValue(...args) : returnValue) as TReturnValue
   }
 
   let error = new Error(
